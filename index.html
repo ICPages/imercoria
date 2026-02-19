@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Imer Coria | Portafolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="container nav">
+        <h2 class="logo">Imer Coria</h2>
+        <nav>
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#contacto" class="btn-nav">Contacto</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container hero-content">
+        <div>
+            <h1>Soluciones Digitales Creativas</h1>
+            <p>Desarrollo web, edición de video y diseño digital para negocios que quieren crecer con presencia profesional.</p>
+            <a href="#contacto" class="btn-primary">Trabajemos juntos</a>
+        </div>
+    </div>
+</section>
+
+<section id="sobre-mi" class="section">
+    <div class="container">
+        <h2>Sobre mí</h2>
+        <p>
+            Profesional con formación en Ingeniería en Mecatrónica e Ingeniería en Sistemas y Tecnologías de la Información.
+            Desarrollo páginas web y tiendas online a la medida, desde landing pages hasta sistemas con pagos automáticos y dominio incluido.
+        </p>
+        <p>
+            También realizo armado, reparación y mantenimiento de redes y equipos de cómputo, brindando soporte técnico presencial y remoto con soluciones prácticas y accesibles.
+        </p>
+    </div>
+</section>
+
+<section id="servicios" class="section bg-light">
+    <div class="container">
+        <h2>Servicios</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Desarrollo Web</h3>
+                <p>Landing pages, sitios corporativos, tiendas online y sistemas personalizados con pagos automáticos.</p>
+            </div>
+            <div class="card">
+                <h3>Edición de Video</h3>
+                <p>Videos institucionales, promocionales y contenido para redes sociales.</p>
+            </div>
+            <div class="card">
+                <h3>Diseño de Flyers</h3>
+                <p>Material publicitario digital e impreso con diseño moderno y atractivo.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="proyectos" class="section">
+    <div class="container">
+        <h2>Proyectos</h2>
+        <div class="cards">
+
+            <div class="card">
+                <h3>Proyecto Foto Albarrán</h3>
+                <p>Landing page conceptual para servicios digitales.</p>
+                <a href="https://icpages.github.io/FotoAlbarran/" target="_blank">Ver proyecto</a>
+            </div>
+
+            <div class="card">
+                <h3>Proyecto Médano</h3>
+                <p>Diseño creativo y estructuración web moderna.</p>
+                <a href="https://icpages.github.io/M-dano/" target="_blank">Ver proyecto</a>
+            </div>
+
+            <div class="card">
+                <h3>Coria & Asociados</h3>
+                <p>Proyecto tratado para despacho profesional.</p>
+                <a href="https://icpages.github.io/Coria-Asociados/" target="_blank">Ver proyecto</a>
+            </div>
+
+            <div class="card">
+                <h3>Atoyac 360</h3>
+                <p>Proyecto propio real con dominio activo.</p>
+                <a href="https://atoyac360.com.mx/" target="_blank">Ver proyecto</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="contacto" class="section bg-light">
+    <div class="container">
+        <h2>Contacto</h2>
+        <p>¿Listo para llevar tu proyecto al siguiente nivel?</p>
+        <div class="contact-links">
+            <a href="https://wa.me/522221106016" target="_blank" class="btn-primary">WhatsApp</a>
+            <a href="https://linktr.ee/imercoria" target="_blank" class="btn-secondary">Linktree</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>© 2026 Imer Coria - Soluciones Digitales</p>
+    </div>
+</footer>
+
+<script>
+    const elements = document.querySelectorAll('.card, .section h2');
+
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting){
+                entry.target.classList.add('show');
+            }
+        });
+    }, { threshold: 0.2 });
+
+    elements.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
