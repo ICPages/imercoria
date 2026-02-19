@@ -273,3 +273,48 @@ footer {
         max-width: 1300px;
     }
 }
+
+/* ================= PROCESS SECTION ================= */
+
+.process {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.process-step {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: 0.4s ease;
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.process-step span {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--primary);
+    display: block;
+    margin-bottom: 10px;
+}
+
+.process-step:hover {
+    transform: translateY(-8px);
+}
+
+/* Animación */
+.process-step.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsive ajuste */
+@media (max-width: 768px) {
+    .process-step {
+        padding: 25px;
+    }
+}
